@@ -1,106 +1,106 @@
 {
   "schemaVersion": 2,
   "identifier": "top.madis.pass",
-  "version": "0.1.15",
+  "version": "0.1.16",
   "packages": [
     {
       "target": "windows-x64",
       "os": "windows",
       "arch": "x86_64",
       "format": "nsis",
-      "name": "madis-pass_0.1.15_windows-x64-setup.exe",
-      "size": 5157144,
-      "sha256": "c3eec36166b10114b7e3af7a91854277674029255f642978721b38a247bd2cf6",
-      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_windows-x64-setup.exe",
-      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_windows-x64-setup.exe.minisig"
+      "name": "madis-pass_0.1.16_windows-x64-setup.exe",
+      "size": 5158614,
+      "sha256": "755be99eecc1cdf9ea5eca2cd8304b8b6dff7b366dfcc91e803e65a5e42e870f",
+      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_windows-x64-setup.exe",
+      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_windows-x64-setup.exe.minisig"
     },
     {
       "target": "windows-x64",
       "os": "windows",
       "arch": "x86_64",
       "format": "msi",
-      "name": "madis-pass_0.1.15_windows-x64.msi",
-      "size": 6496256,
-      "sha256": "50df4f0d0cc86cd9c5a872b23aabdb4161195bb61b37b7a55545b4abedbcf668",
-      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_windows-x64.msi",
-      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_windows-x64.msi.minisig"
+      "name": "madis-pass_0.1.16_windows-x64.msi",
+      "size": 6500352,
+      "sha256": "4bd4a561665456c024be620dca523b8a5994d3af1d4196e4ab451078b3835df0",
+      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_windows-x64.msi",
+      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_windows-x64.msi.minisig"
     },
     {
       "target": "linux-x64",
       "os": "linux",
       "arch": "x86_64",
       "format": "appimage",
-      "name": "madis-pass_0.1.15_linux-x64.AppImage",
-      "size": 9533944,
-      "sha256": "4c6d57387d17ddf95e68ffa9bf22b9f41a7abd0387630435c6950f0f6ba80d1a",
-      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_linux-x64.AppImage",
-      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_linux-x64.AppImage.minisig"
+      "name": "madis-pass_0.1.16_linux-x64.AppImage",
+      "size": 9542136,
+      "sha256": "6fb374d1632af346969a64d522f9046aed568d747cb11bfcccb62368b33bc998",
+      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_linux-x64.AppImage",
+      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_linux-x64.AppImage.minisig"
     },
     {
       "target": "linux-x64",
       "os": "linux",
       "arch": "x86_64",
       "format": "deb",
-      "name": "madis-pass_0.1.15_linux-x64.deb",
-      "size": 6763310,
-      "sha256": "cee8c2fb5e498df076b35db4a9a1d4bfd012616708361e27193010ff2402501e",
-      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_linux-x64.deb",
-      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_linux-x64.deb.minisig"
+      "name": "madis-pass_0.1.16_linux-x64.deb",
+      "size": 6773204,
+      "sha256": "1f0842e86f68e71745f7fc5ccef642bc1c9ce4a675f5d733f8b3a8c42887b6c6",
+      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_linux-x64.deb",
+      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_linux-x64.deb.minisig"
     },
     {
       "target": "linux-x64",
       "os": "linux",
       "arch": "x86_64",
       "format": "rpm",
-      "name": "madis-pass_0.1.15_linux-x64.rpm",
-      "size": 8259241,
-      "sha256": "94e1573fab4335c8b19d1b7284774f46bb979db2029feeb0f628303f1d3a3418",
-      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_linux-x64.rpm",
-      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_linux-x64.rpm.minisig"
+      "name": "madis-pass_0.1.16_linux-x64.rpm",
+      "size": 8260621,
+      "sha256": "dad62f39b75400cbc3af26b316c496f9558a0ee991c8023e6ae2ef276b3e6ebf",
+      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_linux-x64.rpm",
+      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_linux-x64.rpm.minisig"
     },
     {
       "target": "macos-x64",
       "os": "macos",
       "arch": "x86_64",
       "format": "dmg",
-      "name": "madis-pass_0.1.15_macos-x64.dmg",
-      "size": 7509100,
-      "sha256": "27937bbe27cfae5db0a9b93e8ab966e9b0787190b8915fd90834302f39fbdf85",
-      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_macos-x64.dmg",
-      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_macos-x64.dmg.minisig"
+      "name": "madis-pass_0.1.16_macos-x64.dmg",
+      "size": 7511093,
+      "sha256": "163f31b1410bfb8c77a17e1e98fa209c814a451e1a5be3e0629c19f3f6dc9046",
+      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_macos-x64.dmg",
+      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_macos-x64.dmg.minisig"
     },
     {
       "target": "macos-x64",
       "os": "macos",
       "arch": "x86_64",
       "format": "app.tar.gz",
-      "name": "madis-pass_0.1.15_macos-x64.app.tar.gz",
-      "size": 7054203,
-      "sha256": "1a4239120b021b450b6027e345cfc2cb9bafc69827d14594fe44dc11c4078fb9",
-      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_macos-x64.app.tar.gz",
-      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_macos-x64.app.tar.gz.minisig"
+      "name": "madis-pass_0.1.16_macos-x64.app.tar.gz",
+      "size": 7055838,
+      "sha256": "e8186a50a372d24e439b0de9986277c2b18a5de3291b09beb1382ac7a3249e5c",
+      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_macos-x64.app.tar.gz",
+      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_macos-x64.app.tar.gz.minisig"
     },
     {
       "target": "macos-arm64",
       "os": "macos",
       "arch": "aarch64",
       "format": "dmg",
-      "name": "madis-pass_0.1.15_macos-arm64.dmg",
-      "size": 6984621,
-      "sha256": "e1997420e89f8179b881aba5e05c6dbe7012184d877f1105f218f5b48dfa3cce",
-      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_macos-arm64.dmg",
-      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_macos-arm64.dmg.minisig"
+      "name": "madis-pass_0.1.16_macos-arm64.dmg",
+      "size": 6985287,
+      "sha256": "c666c7c0d841ffc63ad32f3d6796e4c0f887264a1b00e7604fba76263a5bb598",
+      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_macos-arm64.dmg",
+      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_macos-arm64.dmg.minisig"
     },
     {
       "target": "macos-arm64",
       "os": "macos",
       "arch": "aarch64",
       "format": "app.tar.gz",
-      "name": "madis-pass_0.1.15_macos-arm64.app.tar.gz",
-      "size": 6635545,
-      "sha256": "a97ea69ce39f184b370a34028ac0d410772820e6d2396a1e79d259ab454ed4e4",
-      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_macos-arm64.app.tar.gz",
-      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.15_macos-arm64.app.tar.gz.minisig"
+      "name": "madis-pass_0.1.16_macos-arm64.app.tar.gz",
+      "size": 6636408,
+      "sha256": "49184ff2e3c95297f1b2c7e92ea92430ec05639adc4168d3354c8637d30127e8",
+      "url": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_macos-arm64.app.tar.gz",
+      "signature": "https://github.com/MadisTop/madis-pass/releases/latest/download/madis-pass_0.1.16_macos-arm64.app.tar.gz.minisig"
     }
   ]
 }
