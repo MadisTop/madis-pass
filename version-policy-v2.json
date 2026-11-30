@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "productId": "madis-pass",
-  "sequence": 14,
-  "generatedAt": "2026-11-24T01:54:21Z",
-  "latestVersion": "0.1.14",
+  "sequence": 15,
+  "generatedAt": "2026-11-30T00:44:06Z",
+  "latestVersion": "0.1.15",
   "offlineGraceDays": 14,
   "releases": {
     "0.1.0": {
@@ -73,7 +73,12 @@
     },
     "0.1.14": {
       "releasedAt": "2026-11-24T01:54:21Z",
-      "expiresAt": "2027-11-24T01:54:21Z"
+      "expiresAt": "2026-12-30T00:44:06Z",
+      "supersededAt": "2026-11-30T00:44:06Z"
+    },
+    "0.1.15": {
+      "releasedAt": "2026-11-30T00:44:06Z",
+      "expiresAt": "2027-11-30T00:44:06Z"
     }
   }
 }
